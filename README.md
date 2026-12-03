@@ -2,7 +2,7 @@
   <img
     src="./assets/profile-terminal.svg"
     width="100%"
-    alt="Shrey Gajjar - KEYS-A15 terminal profile"
+    alt="KEYS-A15 terminal profile"
   />
 </p>
 
