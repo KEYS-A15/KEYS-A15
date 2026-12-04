@@ -260,7 +260,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
     </g>
   </g>
   <text class="credential" x="47.8" y="103" font-size="14" textLength="451.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-1)">AI/ML Engineer // Researcher // Open-Source Contributor</text>
-  <text class="credential" x="47.8" y="125" font-size="14" textLength="533.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-2)">MS Computer Science @ASU | AI Data Analyst @Decision Theatre, ASU</text>
+  <text class="credential" font-style="italic" x="47.8" y="125" font-size="14" textLength="533.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-2)">MS Computer Science @ASU | AI Data Analyst @Decision Theatre, ASU</text>
   <use href="#glass" aria-hidden="true"/>
   <rect id="cursor" x="22" y="21" width="7.3" height="14.5" fill="#a2ebaf" aria-hidden="true"/>
 </svg>
