@@ -2,7 +2,7 @@
   <img
     src="./assets/profile-terminal.svg"
     width="100%"
-    alt="KEYS-A15 terminal profile"
+    alt="Shrey Gajjar - AI/ML Engineer, Researcher, and Open-Source Contributor. MS Computer Science at ASU and AI Data Analyst at Decision Theatre, ASU."
   />
 </p>
 
