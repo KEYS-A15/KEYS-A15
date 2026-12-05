@@ -8,9 +8,9 @@
 
 <p align="center">
   <img
-    src="./assets/contribution-grid.svg"
+    src="./assets/project-carousel.svg"
     width="100%"
-    alt="Animated GitHub contribution activity"
+    alt="Selected work by Shrey Gajjar, an animated rotation of 19 projects and research entries"
   />
 </p>
 
