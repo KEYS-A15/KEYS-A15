@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="151"
-     viewBox="0 0 720 151" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="175"
+     viewBox="0 0 720 175" role="img" aria-labelledby="title desc">
   <title id="title">KEYS-A15 terminal profile — Shrey Gajjar</title>
   <desc id="desc">AI/ML Engineer // Researcher // Open-Source Contributor. MS Computer Science @ASU | AI Data Analyst @Decision Theatre, ASU.</desc>
   <metadata>Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
@@ -96,29 +96,21 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
   <defs>
-    <pattern id="scanlines" width="1" height="4" patternUnits="userSpaceOnUse">
-      <rect width="1" height="1" fill="#39ff88" opacity=".075"/>
+    <pattern id="scanlines" width="1" height="3" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#39ff88" opacity=".055"/>
     </pattern>
-    <linearGradient id="refresh-light" x2="0" y2="1">
-      <stop stop-color="#9dffbd" stop-opacity="0"/>
-      <stop offset=".8" stop-color="#9dffbd" stop-opacity=".045"/>
-      <stop offset="1" stop-color="#9dffbd" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="screen"><rect width="720" height="151" rx="10"/></clipPath>
+    <clipPath id="screen"><rect width="720" height="175" rx="10"/></clipPath>
     <g id="terminal-frame">
-      <rect width="720" height="151" rx="10" fill="#020906"/>
-      <rect x=".5" y=".5" width="719" height="150" rx="9.5" fill="none" stroke="#174d2e"/>
+      <rect width="720" height="175" rx="10" fill="#020906"/>
+      <rect x=".5" y=".5" width="719" height="174" rx="9.5" fill="none" stroke="#174d2e"/>
       <path d="M1 18V10Q1 1 10 1H18 M702 1h8q9 0 9 9v8
-               M1 133v8q0 9 9 9h8 M702 150h8q9 0 9-9v-8"
+               M1 157v8q0 9 9 9h8 M702 174h8q9 0 9-9v-8"
             fill="none" stroke="#2ca85a" opacity=".5"/>
-    </g>
-    <g id="glass" clip-path="url(#screen)" pointer-events="none">
-      <rect width="720" height="151" fill="url(#scanlines)"/>
-      <rect class="refresh" y="-36" width="720" height="36" fill="url(#refresh-light)"/>
     </g>
     <clipPath id="clip-0"><rect class="reveal line-0" x="21.0" y="16" width="251.4" height="22"/></clipPath>
     <clipPath id="clip-1"><rect class="reveal line-1" x="46.8" y="86" width="453.0" height="22"/></clipPath>
     <clipPath id="clip-2"><rect class="reveal line-2" x="46.8" y="108" width="535.0" height="22"/></clipPath>
+    <clipPath id="clip-3"><rect class="reveal line-3" x="21.0" y="134" width="165.4" height="22"/></clipPath>
     <path id="pixels-0" d="M47.80 52.40h9.42v4.88h-9.42z M62.20 68.60h9.42v4.88h-9.42z M76.60 47.00h9.42v4.88h-9.42z M91.00 47.00h9.42v4.88h-9.42z M76.60 74.00h9.42v4.88h-9.42z"/>
     <path id="pixels-1" d="M52.60 47.00h19.02v4.88h-19.02z M62.20 74.00h9.42v4.88h-9.42z M47.80 79.40h19.02v4.88h-19.02z M76.60 57.80h9.42v4.88h-9.42z M91.00 68.60h9.42v4.88h-9.42z M105.40 63.20h19.02v4.88h-19.02z M105.40 74.00h9.42v4.88h-9.42z M134.20 52.40h9.42v4.88h-9.42z M134.20 79.40h23.82v4.88h-23.82z M177.40 57.80h9.42v4.88h-9.42z M239.80 47.00h14.22v4.88h-14.22z M235.00 57.80h9.42v4.88h-9.42z"/>
     <path id="pixels-2" d="M76.60 68.60h9.42v4.88h-9.42z M91.00 74.00h9.42v4.88h-9.42z M105.40 47.00h19.02v4.88h-19.02z M105.40 52.40h9.42v4.88h-9.42z M105.40 57.80h9.42v4.88h-9.42z M119.80 57.80h9.42v4.88h-9.42z M105.40 79.40h9.42v4.88h-9.42z M134.20 47.00h23.82v4.88h-23.82z M134.20 57.80h9.42v4.88h-9.42z M249.40 57.80h9.42v4.88h-9.42z M235.00 63.20h9.42v4.88h-9.42z M235.00 68.60h23.82v4.88h-23.82z M278.20 52.40h9.42v4.88h-9.42z M278.20 74.00h9.42v4.88h-9.42z M268.60 79.40h14.22v4.88h-14.22z M307.00 52.40h9.42v4.88h-9.42z M307.00 57.80h9.42v4.88h-9.42z M335.80 63.20h9.42v4.88h-9.42z M364.60 74.00h4.62v4.88h-4.62z"/>
@@ -140,76 +132,86 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
     .command { fill: #9dffbd; font-weight: 400; }
     .command .flag { opacity: .72; }
     .credential { fill: #89cb9e; }
-    #cursor { transform: translate(558.8px, 92px); }
+    #cursor { transform: translate(163.4px, 118px); }
     @media (prefers-reduced-motion: no-preference) {
-      .line-0 { animation: line-0 5570ms step-end both; }
-      .line-1 { animation: line-1 5570ms step-end both; }
-      .line-2 { animation: line-2 5570ms step-end both; }
+      .line-0 { animation: line-0 6460ms step-end both; }
+      .line-1 { animation: line-1 6460ms step-end both; }
+      .line-2 { animation: line-2 6460ms step-end both; }
+      .line-3 { animation: line-3 6460ms step-end both; }
       .pixels { animation: assemble 176ms steps(1) var(--delay) both; }
       #cursor {
-        animation: cursor-position 5570ms step-end both,
-                   cursor-phase 5570ms step-end both,
-                   idle 1s step-end 5570ms infinite;
+        animation: cursor-position 6460ms step-end both,
+                   cursor-phase 6460ms step-end both,
+                   idle 1s step-end 6460ms infinite;
       }
-      .refresh { animation: refresh 7.6s linear infinite; }
+      #static-a { animation: static-a 17s step-end infinite; }
+      #static-b { animation: static-b 17s step-end infinite; }
     }
-    @keyframes line-0 { 0% { width: 0; } 2.0826% { width: 9.6px; } 3.6984% { width: 18.2px; } 4.0754% { width: 26.8px; } 5.0449% { width: 35.4px; } 5.6194% { width: 44.0px; } 6.0503% { width: 52.6px; } 6.7325% { width: 61.2px; } 7.1993% { width: 69.8px; } 7.9533% { width: 78.4px; } 8.3303% { width: 87.0px; } 10.1616% { width: 95.6px; } 10.7361% { width: 104.2px; } 11.1670% { width: 112.8px; } 11.8492% { width: 121.4px; } 12.3160% { width: 130.0px; } 13.0700% { width: 138.6px; } 13.4470% { width: 147.2px; } 14.4165% { width: 155.8px; } 14.9910% { width: 164.4px; } 15.4219% { width: 173.0px; } 16.9659% { width: 181.6px; } 17.4327% { width: 190.2px; } 18.1867% { width: 198.8px; } 18.5637% { width: 207.4px; } 19.5332% { width: 216.0px; } 20.1077% { width: 224.6px; } 20.5386% { width: 233.2px; } 21.2208% { width: 241.8px; } 21.6876% { width: 250.4px; } }
-    @keyframes line-1 { 0% { width: 0; } 48.7074% { width: 9.2px; } 49.0485% { width: 17.4px; } 49.3178% { width: 25.6px; } 49.8025% { width: 33.8px; } 50.0539% { width: 42.0px; } 50.8618% { width: 50.2px; } 51.0952% { width: 58.4px; } 51.4363% { width: 66.6px; } 51.7056% { width: 74.8px; } 52.1903% { width: 83.0px; } 52.4417% { width: 91.2px; } 52.8187% { width: 99.4px; } 53.0521% { width: 107.6px; } 53.3932% { width: 115.8px; } 54.0934% { width: 124.0px; } 54.5781% { width: 132.2px; } 54.8294% { width: 140.4px; } 55.6373% { width: 148.6px; } 55.8707% { width: 156.8px; } 56.2118% { width: 165.0px; } 56.4811% { width: 173.2px; } 56.9659% { width: 181.4px; } 57.2172% { width: 189.6px; } 57.5943% { width: 197.8px; } 57.8276% { width: 206.0px; } 58.1688% { width: 214.2px; } 58.4381% { width: 222.4px; } 58.9228% { width: 230.6px; } 59.6050% { width: 238.8px; } 59.9820% { width: 247.0px; } 60.2154% { width: 255.2px; } 60.9874% { width: 263.4px; } 61.2567% { width: 271.6px; } 61.7415% { width: 279.8px; } 61.9928% { width: 288.0px; } 62.3698% { width: 296.2px; } 62.6032% { width: 304.4px; } 62.9443% { width: 312.6px; } 63.2136% { width: 320.8px; } 63.6984% { width: 329.0px; } 63.9497% { width: 337.2px; } 64.3268% { width: 345.4px; } 64.5601% { width: 353.6px; } 65.3321% { width: 361.8px; } 65.6014% { width: 370.0px; } 66.0862% { width: 378.2px; } 66.3375% { width: 386.4px; } 66.7145% { width: 394.6px; } 66.9479% { width: 402.8px; } 67.2890% { width: 411.0px; } 67.5583% { width: 419.2px; } 68.0431% { width: 427.4px; } 68.2944% { width: 435.6px; } 68.6715% { width: 443.8px; } 68.9048% { width: 452.0px; } }
-    @keyframes line-2 { 0% { width: 0; } 72.2442% { width: 9.2px; } 72.5673% { width: 17.4px; } 73.1957% { width: 25.6px; } 73.6266% { width: 33.8px; } 73.9138% { width: 42.0px; } 74.2908% { width: 50.2px; } 74.5422% { width: 58.4px; } 74.8654% { width: 66.6px; } 75.0808% { width: 74.8px; } 75.5117% { width: 83.0px; } 75.7989% { width: 91.2px; } 76.5889% { width: 99.4px; } 76.8402% { width: 107.6px; } 77.1634% { width: 115.8px; } 77.3788% { width: 124.0px; } 77.8097% { width: 132.2px; } 78.0969% { width: 140.4px; } 78.4740% { width: 148.6px; } 78.7253% { width: 156.8px; } 79.4614% { width: 165.0px; } 79.6768% { width: 173.2px; } 80.1077% { width: 181.4px; } 80.3950% { width: 189.6px; } 80.7720% { width: 197.8px; } 81.4363% { width: 206.0px; } 82.1724% { width: 214.2px; } 82.8007% { width: 222.4px; } 83.2316% { width: 230.6px; } 83.5189% { width: 238.8px; } 84.3088% { width: 247.0px; } 84.5601% { width: 255.2px; } 84.8833% { width: 263.4px; } 85.0987% { width: 271.6px; } 85.5296% { width: 279.8px; } 86.2298% { width: 288.0px; } 86.6068% { width: 296.2px; } 86.8582% { width: 304.4px; } 87.1813% { width: 312.6px; } 87.3968% { width: 320.8px; } 87.8276% { width: 329.0px; } 88.1149% { width: 337.2px; } 88.4919% { width: 345.4px; } 89.1562% { width: 353.6px; } 89.4794% { width: 361.8px; } 89.6948% { width: 370.0px; } 90.1257% { width: 378.2px; } 90.4129% { width: 386.4px; } 90.7899% { width: 394.6px; } 91.0413% { width: 402.8px; } 91.3645% { width: 411.0px; } 91.5799% { width: 419.2px; } 92.0108% { width: 427.4px; } 92.7110% { width: 435.6px; } 93.0880% { width: 443.8px; } 93.3393% { width: 452.0px; } 93.6625% { width: 460.2px; } 93.8779% { width: 468.4px; } 94.3088% { width: 476.6px; } 94.5961% { width: 484.8px; } 94.9731% { width: 493.0px; } 95.2244% { width: 501.2px; } 95.9605% { width: 509.4px; } 96.1759% { width: 517.6px; } 96.6068% { width: 525.8px; } 96.8941% { width: 534.0px; } }
+    @keyframes line-0 { 0% { width: 0; } 1.7957% { width: 9.6px; } 3.1889% { width: 18.2px; } 3.5139% { width: 26.8px; } 4.3498% { width: 35.4px; } 4.8452% { width: 44.0px; } 5.2167% { width: 52.6px; } 5.8050% { width: 61.2px; } 6.2074% { width: 69.8px; } 6.8576% { width: 78.4px; } 7.1827% { width: 87.0px; } 8.7616% { width: 95.6px; } 9.2570% { width: 104.2px; } 9.6285% { width: 112.8px; } 10.2167% { width: 121.4px; } 10.6192% { width: 130.0px; } 11.2693% { width: 138.6px; } 11.5944% { width: 147.2px; } 12.4303% { width: 155.8px; } 12.9257% { width: 164.4px; } 13.2972% { width: 173.0px; } 14.6285% { width: 181.6px; } 15.0310% { width: 190.2px; } 15.6811% { width: 198.8px; } 16.0062% { width: 207.4px; } 16.8421% { width: 216.0px; } 17.3375% { width: 224.6px; } 17.7090% { width: 233.2px; } 18.2972% { width: 241.8px; } 18.6997% { width: 250.4px; } }
+    @keyframes line-1 { 0% { width: 0; } 41.9969% { width: 9.2px; } 42.2910% { width: 17.4px; } 42.5232% { width: 25.6px; } 42.9412% { width: 33.8px; } 43.1579% { width: 42.0px; } 43.8545% { width: 50.2px; } 44.0557% { width: 58.4px; } 44.3498% { width: 66.6px; } 44.5820% { width: 74.8px; } 45.0000% { width: 83.0px; } 45.2167% { width: 91.2px; } 45.5418% { width: 99.4px; } 45.7430% { width: 107.6px; } 46.0372% { width: 115.8px; } 46.6409% { width: 124.0px; } 47.0588% { width: 132.2px; } 47.2755% { width: 140.4px; } 47.9721% { width: 148.6px; } 48.1734% { width: 156.8px; } 48.4675% { width: 165.0px; } 48.6997% { width: 173.2px; } 49.1176% { width: 181.4px; } 49.3344% { width: 189.6px; } 49.6594% { width: 197.8px; } 49.8607% { width: 206.0px; } 50.1548% { width: 214.2px; } 50.3870% { width: 222.4px; } 50.8050% { width: 230.6px; } 51.3932% { width: 238.8px; } 51.7183% { width: 247.0px; } 51.9195% { width: 255.2px; } 52.5851% { width: 263.4px; } 52.8173% { width: 271.6px; } 53.2353% { width: 279.8px; } 53.4520% { width: 288.0px; } 53.7771% { width: 296.2px; } 53.9783% { width: 304.4px; } 54.2724% { width: 312.6px; } 54.5046% { width: 320.8px; } 54.9226% { width: 329.0px; } 55.1393% { width: 337.2px; } 55.4644% { width: 345.4px; } 55.6656% { width: 353.6px; } 56.3313% { width: 361.8px; } 56.5635% { width: 370.0px; } 56.9814% { width: 378.2px; } 57.1981% { width: 386.4px; } 57.5232% { width: 394.6px; } 57.7245% { width: 402.8px; } 58.0186% { width: 411.0px; } 58.2508% { width: 419.2px; } 58.6687% { width: 427.4px; } 58.8854% { width: 435.6px; } 59.2105% { width: 443.8px; } 59.4118% { width: 452.0px; } }
+    @keyframes line-2 { 0% { width: 0; } 62.2910% { width: 9.2px; } 62.5697% { width: 17.4px; } 63.1115% { width: 25.6px; } 63.4830% { width: 33.8px; } 63.7307% { width: 42.0px; } 64.0557% { width: 50.2px; } 64.2724% { width: 58.4px; } 64.5511% { width: 66.6px; } 64.7368% { width: 74.8px; } 65.1084% { width: 83.0px; } 65.3560% { width: 91.2px; } 66.0372% { width: 99.4px; } 66.2539% { width: 107.6px; } 66.5325% { width: 115.8px; } 66.7183% { width: 124.0px; } 67.0898% { width: 132.2px; } 67.3375% { width: 140.4px; } 67.6625% { width: 148.6px; } 67.8793% { width: 156.8px; } 68.5139% { width: 165.0px; } 68.6997% { width: 173.2px; } 69.0712% { width: 181.4px; } 69.3189% { width: 189.6px; } 69.6440% { width: 197.8px; } 70.2167% { width: 206.0px; } 70.8514% { width: 214.2px; } 71.3932% { width: 222.4px; } 71.7647% { width: 230.6px; } 72.0124% { width: 238.8px; } 72.6935% { width: 247.0px; } 72.9102% { width: 255.2px; } 73.1889% { width: 263.4px; } 73.3746% { width: 271.6px; } 73.7461% { width: 279.8px; } 74.3498% { width: 288.0px; } 74.6749% { width: 296.2px; } 74.8916% { width: 304.4px; } 75.1703% { width: 312.6px; } 75.3560% { width: 320.8px; } 75.7276% { width: 329.0px; } 75.9752% { width: 337.2px; } 76.3003% { width: 345.4px; } 76.8731% { width: 353.6px; } 77.1517% { width: 361.8px; } 77.3375% { width: 370.0px; } 77.7090% { width: 378.2px; } 77.9567% { width: 386.4px; } 78.2817% { width: 394.6px; } 78.4985% { width: 402.8px; } 78.7771% { width: 411.0px; } 78.9628% { width: 419.2px; } 79.3344% { width: 427.4px; } 79.9381% { width: 435.6px; } 80.2632% { width: 443.8px; } 80.4799% { width: 452.0px; } 80.7585% { width: 460.2px; } 80.9443% { width: 468.4px; } 81.3158% { width: 476.6px; } 81.5635% { width: 484.8px; } 81.8885% { width: 493.0px; } 82.1053% { width: 501.2px; } 82.7399% { width: 509.4px; } 82.9257% { width: 517.6px; } 83.2972% { width: 525.8px; } 83.5449% { width: 534.0px; } }
+    @keyframes line-3 { 0% { width: 0; } 86.1610% { width: 9.6px; } 87.5542% { width: 18.2px; } 87.8793% { width: 26.8px; } 88.7152% { width: 35.4px; } 89.2105% { width: 44.0px; } 89.5820% { width: 52.6px; } 90.1703% { width: 61.2px; } 90.5728% { width: 69.8px; } 91.2229% { width: 78.4px; } 92.2910% { width: 87.0px; } 93.1269% { width: 95.6px; } 93.6223% { width: 104.2px; } 93.9938% { width: 112.8px; } 94.5820% { width: 121.4px; } 94.9845% { width: 130.0px; } 95.6347% { width: 138.6px; } 95.9598% { width: 147.2px; } 96.7957% { width: 155.8px; } 97.2910% { width: 164.4px; } }
     @keyframes cursor-position {
-      0.0000% { transform: translate(0.0px, 0px); } 2.0826% { transform: translate(8.6px, 0px); } 3.6984% { transform: translate(17.2px, 0px); }
-      4.0754% { transform: translate(25.8px, 0px); } 5.0449% { transform: translate(34.4px, 0px); } 5.6194% { transform: translate(43.0px, 0px); }
-      6.0503% { transform: translate(51.6px, 0px); } 6.7325% { transform: translate(60.2px, 0px); } 7.1993% { transform: translate(68.8px, 0px); }
-      7.9533% { transform: translate(77.4px, 0px); } 8.3303% { transform: translate(86.0px, 0px); } 10.1616% { transform: translate(94.6px, 0px); }
-      10.7361% { transform: translate(103.2px, 0px); } 11.1670% { transform: translate(111.8px, 0px); } 11.8492% { transform: translate(120.4px, 0px); }
-      12.3160% { transform: translate(129.0px, 0px); } 13.0700% { transform: translate(137.6px, 0px); } 13.4470% { transform: translate(146.2px, 0px); }
-      14.4165% { transform: translate(154.8px, 0px); } 14.9910% { transform: translate(163.4px, 0px); } 15.4219% { transform: translate(172.0px, 0px); }
-      16.9659% { transform: translate(180.6px, 0px); } 17.4327% { transform: translate(189.2px, 0px); } 18.1867% { transform: translate(197.8px, 0px); }
-      18.5637% { transform: translate(206.4px, 0px); } 19.5332% { transform: translate(215.0px, 0px); } 20.1077% { transform: translate(223.6px, 0px); }
-      20.5386% { transform: translate(232.2px, 0px); } 21.2208% { transform: translate(240.8px, 0px); } 21.6876% { transform: translate(249.4px, 0px); }
-      23.3393% { transform: translate(25.8px, 22px); } 48.4740% { transform: translate(25.8px, 70px); } 48.7074% { transform: translate(34.0px, 70px); }
-      49.0485% { transform: translate(42.2px, 70px); } 49.3178% { transform: translate(50.4px, 70px); } 49.8025% { transform: translate(58.6px, 70px); }
-      50.0539% { transform: translate(66.8px, 70px); } 50.8618% { transform: translate(75.0px, 70px); } 51.0952% { transform: translate(83.2px, 70px); }
-      51.4363% { transform: translate(91.4px, 70px); } 51.7056% { transform: translate(99.6px, 70px); } 52.1903% { transform: translate(107.8px, 70px); }
-      52.4417% { transform: translate(116.0px, 70px); } 52.8187% { transform: translate(124.2px, 70px); } 53.0521% { transform: translate(132.4px, 70px); }
-      53.3932% { transform: translate(140.6px, 70px); } 54.0934% { transform: translate(148.8px, 70px); } 54.5781% { transform: translate(157.0px, 70px); }
-      54.8294% { transform: translate(165.2px, 70px); } 55.6373% { transform: translate(173.4px, 70px); } 55.8707% { transform: translate(181.6px, 70px); }
-      56.2118% { transform: translate(189.8px, 70px); } 56.4811% { transform: translate(198.0px, 70px); } 56.9659% { transform: translate(206.2px, 70px); }
-      57.2172% { transform: translate(214.4px, 70px); } 57.5943% { transform: translate(222.6px, 70px); } 57.8276% { transform: translate(230.8px, 70px); }
-      58.1688% { transform: translate(239.0px, 70px); } 58.4381% { transform: translate(247.2px, 70px); } 58.9228% { transform: translate(255.4px, 70px); }
-      59.6050% { transform: translate(263.6px, 70px); } 59.9820% { transform: translate(271.8px, 70px); } 60.2154% { transform: translate(280.0px, 70px); }
-      60.9874% { transform: translate(288.2px, 70px); } 61.2567% { transform: translate(296.4px, 70px); } 61.7415% { transform: translate(304.6px, 70px); }
-      61.9928% { transform: translate(312.8px, 70px); } 62.3698% { transform: translate(321.0px, 70px); } 62.6032% { transform: translate(329.2px, 70px); }
-      62.9443% { transform: translate(337.4px, 70px); } 63.2136% { transform: translate(345.6px, 70px); } 63.6984% { transform: translate(353.8px, 70px); }
-      63.9497% { transform: translate(362.0px, 70px); } 64.3268% { transform: translate(370.2px, 70px); } 64.5601% { transform: translate(378.4px, 70px); }
-      65.3321% { transform: translate(386.6px, 70px); } 65.6014% { transform: translate(394.8px, 70px); } 66.0862% { transform: translate(403.0px, 70px); }
-      66.3375% { transform: translate(411.2px, 70px); } 66.7145% { transform: translate(419.4px, 70px); } 66.9479% { transform: translate(427.6px, 70px); }
-      67.2890% { transform: translate(435.8px, 70px); } 67.5583% { transform: translate(444.0px, 70px); } 68.0431% { transform: translate(452.2px, 70px); }
-      68.2944% { transform: translate(460.4px, 70px); } 68.6715% { transform: translate(468.6px, 70px); } 68.9048% { transform: translate(476.8px, 70px); }
-      71.9928% { transform: translate(25.8px, 92px); } 72.2442% { transform: translate(34.0px, 92px); } 72.5673% { transform: translate(42.2px, 92px); }
-      73.1957% { transform: translate(50.4px, 92px); } 73.6266% { transform: translate(58.6px, 92px); } 73.9138% { transform: translate(66.8px, 92px); }
-      74.2908% { transform: translate(75.0px, 92px); } 74.5422% { transform: translate(83.2px, 92px); } 74.8654% { transform: translate(91.4px, 92px); }
-      75.0808% { transform: translate(99.6px, 92px); } 75.5117% { transform: translate(107.8px, 92px); } 75.7989% { transform: translate(116.0px, 92px); }
-      76.5889% { transform: translate(124.2px, 92px); } 76.8402% { transform: translate(132.4px, 92px); } 77.1634% { transform: translate(140.6px, 92px); }
-      77.3788% { transform: translate(148.8px, 92px); } 77.8097% { transform: translate(157.0px, 92px); } 78.0969% { transform: translate(165.2px, 92px); }
-      78.4740% { transform: translate(173.4px, 92px); } 78.7253% { transform: translate(181.6px, 92px); } 79.4614% { transform: translate(189.8px, 92px); }
-      79.6768% { transform: translate(198.0px, 92px); } 80.1077% { transform: translate(206.2px, 92px); } 80.3950% { transform: translate(214.4px, 92px); }
-      80.7720% { transform: translate(222.6px, 92px); } 81.4363% { transform: translate(230.8px, 92px); } 82.1724% { transform: translate(239.0px, 92px); }
-      82.8007% { transform: translate(247.2px, 92px); } 83.2316% { transform: translate(255.4px, 92px); } 83.5189% { transform: translate(263.6px, 92px); }
-      84.3088% { transform: translate(271.8px, 92px); } 84.5601% { transform: translate(280.0px, 92px); } 84.8833% { transform: translate(288.2px, 92px); }
-      85.0987% { transform: translate(296.4px, 92px); } 85.5296% { transform: translate(304.6px, 92px); } 86.2298% { transform: translate(312.8px, 92px); }
-      86.6068% { transform: translate(321.0px, 92px); } 86.8582% { transform: translate(329.2px, 92px); } 87.1813% { transform: translate(337.4px, 92px); }
-      87.3968% { transform: translate(345.6px, 92px); } 87.8276% { transform: translate(353.8px, 92px); } 88.1149% { transform: translate(362.0px, 92px); }
-      88.4919% { transform: translate(370.2px, 92px); } 89.1562% { transform: translate(378.4px, 92px); } 89.4794% { transform: translate(386.6px, 92px); }
-      89.6948% { transform: translate(394.8px, 92px); } 90.1257% { transform: translate(403.0px, 92px); } 90.4129% { transform: translate(411.2px, 92px); }
-      90.7899% { transform: translate(419.4px, 92px); } 91.0413% { transform: translate(427.6px, 92px); } 91.3645% { transform: translate(435.8px, 92px); }
-      91.5799% { transform: translate(444.0px, 92px); } 92.0108% { transform: translate(452.2px, 92px); } 92.7110% { transform: translate(460.4px, 92px); }
-      93.0880% { transform: translate(468.6px, 92px); } 93.3393% { transform: translate(476.8px, 92px); } 93.6625% { transform: translate(485.0px, 92px); }
-      93.8779% { transform: translate(493.2px, 92px); } 94.3088% { transform: translate(501.4px, 92px); } 94.5961% { transform: translate(509.6px, 92px); }
-      94.9731% { transform: translate(517.8px, 92px); } 95.2244% { transform: translate(526.0px, 92px); } 95.9605% { transform: translate(534.2px, 92px); }
-      96.1759% { transform: translate(542.4px, 92px); } 96.6068% { transform: translate(550.6px, 92px); } 96.8941% { transform: translate(558.8px, 92px); }
+      0.0000% { transform: translate(0.0px, 0px); } 1.7957% { transform: translate(8.6px, 0px); } 3.1889% { transform: translate(17.2px, 0px); }
+      3.5139% { transform: translate(25.8px, 0px); } 4.3498% { transform: translate(34.4px, 0px); } 4.8452% { transform: translate(43.0px, 0px); }
+      5.2167% { transform: translate(51.6px, 0px); } 5.8050% { transform: translate(60.2px, 0px); } 6.2074% { transform: translate(68.8px, 0px); }
+      6.8576% { transform: translate(77.4px, 0px); } 7.1827% { transform: translate(86.0px, 0px); } 8.7616% { transform: translate(94.6px, 0px); }
+      9.2570% { transform: translate(103.2px, 0px); } 9.6285% { transform: translate(111.8px, 0px); } 10.2167% { transform: translate(120.4px, 0px); }
+      10.6192% { transform: translate(129.0px, 0px); } 11.2693% { transform: translate(137.6px, 0px); } 11.5944% { transform: translate(146.2px, 0px); }
+      12.4303% { transform: translate(154.8px, 0px); } 12.9257% { transform: translate(163.4px, 0px); } 13.2972% { transform: translate(172.0px, 0px); }
+      14.6285% { transform: translate(180.6px, 0px); } 15.0310% { transform: translate(189.2px, 0px); } 15.6811% { transform: translate(197.8px, 0px); }
+      16.0062% { transform: translate(206.4px, 0px); } 16.8421% { transform: translate(215.0px, 0px); } 17.3375% { transform: translate(223.6px, 0px); }
+      17.7090% { transform: translate(232.2px, 0px); } 18.2972% { transform: translate(240.8px, 0px); } 18.6997% { transform: translate(249.4px, 0px); }
+      20.1238% { transform: translate(25.8px, 22px); } 41.7957% { transform: translate(25.8px, 70px); } 41.9969% { transform: translate(34.0px, 70px); }
+      42.2910% { transform: translate(42.2px, 70px); } 42.5232% { transform: translate(50.4px, 70px); } 42.9412% { transform: translate(58.6px, 70px); }
+      43.1579% { transform: translate(66.8px, 70px); } 43.8545% { transform: translate(75.0px, 70px); } 44.0557% { transform: translate(83.2px, 70px); }
+      44.3498% { transform: translate(91.4px, 70px); } 44.5820% { transform: translate(99.6px, 70px); } 45.0000% { transform: translate(107.8px, 70px); }
+      45.2167% { transform: translate(116.0px, 70px); } 45.5418% { transform: translate(124.2px, 70px); } 45.7430% { transform: translate(132.4px, 70px); }
+      46.0372% { transform: translate(140.6px, 70px); } 46.6409% { transform: translate(148.8px, 70px); } 47.0588% { transform: translate(157.0px, 70px); }
+      47.2755% { transform: translate(165.2px, 70px); } 47.9721% { transform: translate(173.4px, 70px); } 48.1734% { transform: translate(181.6px, 70px); }
+      48.4675% { transform: translate(189.8px, 70px); } 48.6997% { transform: translate(198.0px, 70px); } 49.1176% { transform: translate(206.2px, 70px); }
+      49.3344% { transform: translate(214.4px, 70px); } 49.6594% { transform: translate(222.6px, 70px); } 49.8607% { transform: translate(230.8px, 70px); }
+      50.1548% { transform: translate(239.0px, 70px); } 50.3870% { transform: translate(247.2px, 70px); } 50.8050% { transform: translate(255.4px, 70px); }
+      51.3932% { transform: translate(263.6px, 70px); } 51.7183% { transform: translate(271.8px, 70px); } 51.9195% { transform: translate(280.0px, 70px); }
+      52.5851% { transform: translate(288.2px, 70px); } 52.8173% { transform: translate(296.4px, 70px); } 53.2353% { transform: translate(304.6px, 70px); }
+      53.4520% { transform: translate(312.8px, 70px); } 53.7771% { transform: translate(321.0px, 70px); } 53.9783% { transform: translate(329.2px, 70px); }
+      54.2724% { transform: translate(337.4px, 70px); } 54.5046% { transform: translate(345.6px, 70px); } 54.9226% { transform: translate(353.8px, 70px); }
+      55.1393% { transform: translate(362.0px, 70px); } 55.4644% { transform: translate(370.2px, 70px); } 55.6656% { transform: translate(378.4px, 70px); }
+      56.3313% { transform: translate(386.6px, 70px); } 56.5635% { transform: translate(394.8px, 70px); } 56.9814% { transform: translate(403.0px, 70px); }
+      57.1981% { transform: translate(411.2px, 70px); } 57.5232% { transform: translate(419.4px, 70px); } 57.7245% { transform: translate(427.6px, 70px); }
+      58.0186% { transform: translate(435.8px, 70px); } 58.2508% { transform: translate(444.0px, 70px); } 58.6687% { transform: translate(452.2px, 70px); }
+      58.8854% { transform: translate(460.4px, 70px); } 59.2105% { transform: translate(468.6px, 70px); } 59.4118% { transform: translate(476.8px, 70px); }
+      62.0743% { transform: translate(25.8px, 92px); } 62.2910% { transform: translate(34.0px, 92px); } 62.5697% { transform: translate(42.2px, 92px); }
+      63.1115% { transform: translate(50.4px, 92px); } 63.4830% { transform: translate(58.6px, 92px); } 63.7307% { transform: translate(66.8px, 92px); }
+      64.0557% { transform: translate(75.0px, 92px); } 64.2724% { transform: translate(83.2px, 92px); } 64.5511% { transform: translate(91.4px, 92px); }
+      64.7368% { transform: translate(99.6px, 92px); } 65.1084% { transform: translate(107.8px, 92px); } 65.3560% { transform: translate(116.0px, 92px); }
+      66.0372% { transform: translate(124.2px, 92px); } 66.2539% { transform: translate(132.4px, 92px); } 66.5325% { transform: translate(140.6px, 92px); }
+      66.7183% { transform: translate(148.8px, 92px); } 67.0898% { transform: translate(157.0px, 92px); } 67.3375% { transform: translate(165.2px, 92px); }
+      67.6625% { transform: translate(173.4px, 92px); } 67.8793% { transform: translate(181.6px, 92px); } 68.5139% { transform: translate(189.8px, 92px); }
+      68.6997% { transform: translate(198.0px, 92px); } 69.0712% { transform: translate(206.2px, 92px); } 69.3189% { transform: translate(214.4px, 92px); }
+      69.6440% { transform: translate(222.6px, 92px); } 70.2167% { transform: translate(230.8px, 92px); } 70.8514% { transform: translate(239.0px, 92px); }
+      71.3932% { transform: translate(247.2px, 92px); } 71.7647% { transform: translate(255.4px, 92px); } 72.0124% { transform: translate(263.6px, 92px); }
+      72.6935% { transform: translate(271.8px, 92px); } 72.9102% { transform: translate(280.0px, 92px); } 73.1889% { transform: translate(288.2px, 92px); }
+      73.3746% { transform: translate(296.4px, 92px); } 73.7461% { transform: translate(304.6px, 92px); } 74.3498% { transform: translate(312.8px, 92px); }
+      74.6749% { transform: translate(321.0px, 92px); } 74.8916% { transform: translate(329.2px, 92px); } 75.1703% { transform: translate(337.4px, 92px); }
+      75.3560% { transform: translate(345.6px, 92px); } 75.7276% { transform: translate(353.8px, 92px); } 75.9752% { transform: translate(362.0px, 92px); }
+      76.3003% { transform: translate(370.2px, 92px); } 76.8731% { transform: translate(378.4px, 92px); } 77.1517% { transform: translate(386.6px, 92px); }
+      77.3375% { transform: translate(394.8px, 92px); } 77.7090% { transform: translate(403.0px, 92px); } 77.9567% { transform: translate(411.2px, 92px); }
+      78.2817% { transform: translate(419.4px, 92px); } 78.4985% { transform: translate(427.6px, 92px); } 78.7771% { transform: translate(435.8px, 92px); }
+      78.9628% { transform: translate(444.0px, 92px); } 79.3344% { transform: translate(452.2px, 92px); } 79.9381% { transform: translate(460.4px, 92px); }
+      80.2632% { transform: translate(468.6px, 92px); } 80.4799% { transform: translate(476.8px, 92px); } 80.7585% { transform: translate(485.0px, 92px); }
+      80.9443% { transform: translate(493.2px, 92px); } 81.3158% { transform: translate(501.4px, 92px); } 81.5635% { transform: translate(509.6px, 92px); }
+      81.8885% { transform: translate(517.8px, 92px); } 82.1053% { transform: translate(526.0px, 92px); } 82.7399% { transform: translate(534.2px, 92px); }
+      82.9257% { transform: translate(542.4px, 92px); } 83.2972% { transform: translate(550.6px, 92px); } 83.5449% { transform: translate(558.8px, 92px); }
+      85.7585% { transform: translate(0.0px, 118px); } 86.1610% { transform: translate(8.6px, 118px); } 87.5542% { transform: translate(17.2px, 118px); }
+      87.8793% { transform: translate(25.8px, 118px); } 88.7152% { transform: translate(34.4px, 118px); } 89.2105% { transform: translate(43.0px, 118px); }
+      89.5820% { transform: translate(51.6px, 118px); } 90.1703% { transform: translate(60.2px, 118px); } 90.5728% { transform: translate(68.8px, 118px); }
+      91.2229% { transform: translate(77.4px, 118px); } 92.2910% { transform: translate(86.0px, 118px); } 93.1269% { transform: translate(94.6px, 118px); }
+      93.6223% { transform: translate(103.2px, 118px); } 93.9938% { transform: translate(111.8px, 118px); } 94.5820% { transform: translate(120.4px, 118px); }
+      94.9845% { transform: translate(129.0px, 118px); } 95.6347% { transform: translate(137.6px, 118px); } 95.9598% { transform: translate(146.2px, 118px); }
+      96.7957% { transform: translate(154.8px, 118px); } 97.2910% { transform: translate(163.4px, 118px); }
     }
-    @keyframes cursor-phase { 0.0000% { opacity: 1; } 23.3393% { opacity: 1; } 26.0323% { opacity: 0; } 28.5458% { opacity: 1; } 31.2388% { opacity: 0; } 33.7522% { opacity: 1; } 34.1113% { opacity: 0; } 48.4740% { opacity: 1; } 99.9820% { opacity: 1; } }
+    @keyframes cursor-phase { 0.0000% { opacity: 1; } 20.1238% { opacity: 1; } 22.4458% { opacity: 0; } 24.6130% { opacity: 1; } 26.9350% { opacity: 0; } 29.1022% { opacity: 1; } 29.4118% { opacity: 0; } 41.7957% { opacity: 1; } 99.9845% { opacity: 1; } }
     @keyframes idle { 0% { opacity: 1; } 50% { opacity: 0; } }
     @keyframes assemble {
       0% { opacity: 0; }
@@ -217,7 +219,14 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
       58% { opacity: .90; transform: translateX(0); }
       100% { opacity: 1; transform: translateX(0); }
     }
-    @keyframes refresh { to { transform: translateY(187px); } }
+    @keyframes static-a {
+      0%, 5.5%, 33.5%, 71.5%, 100% { opacity: 0; }
+      5%, 33%, 70.8% { opacity: .24; }
+    }
+    @keyframes static-b {
+      0%, 5.8%, 24.7%, 55.7%, 89.9%, 100% { opacity: 0; }
+      5.5%, 24%, 55.2%, 89.3% { opacity: .17; }
+    }
   </style>
   <use href="#terminal-frame"/>
   <text class="command" x="22.0" y="33" font-size="15" textLength="249.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-0)">&gt; initiate <tspan class="flag">--profile</tspan> KEYS-A15</text>
@@ -261,6 +270,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
   </g>
   <text class="credential" x="47.8" y="103" font-size="14" textLength="451.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-1)">AI/ML Engineer // Researcher // Open-Source Contributor</text>
   <text class="credential" font-style="italic" x="47.8" y="125" font-size="14" textLength="533.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-2)">MS Computer Science @ASU | AI Data Analyst @Decision Theatre, ASU</text>
-  <use href="#glass" aria-hidden="true"/>
+  <text class="command" x="22.0" y="151" font-size="15" textLength="163.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-3)">&gt; connect <tspan class="flag">--channel</tspan></text>
+  <g clip-path="url(#screen)" fill="#9dffbd" pointer-events="none" aria-hidden="true">
+    <rect width="720" height="175" fill="url(#scanlines)"/>
+    <path id="static-a" opacity="0" d="M31 114h1v1h-1z M151 36h1v1h-1z M416 79h1v1h-1z M302 91h1v1h-1z M455 85h1v1h-1z M636 99h1v1h-1z M647 164h1v1h-1z M186 161h1v1h-1z M268 111h1v1h-1z M421 63h1v1h-1z M137 50h1v1h-1z M63 142h1v1h-1z M380 127h1v1h-1z M18 142h1v1h-1z M398 25h1v1h-1z M319 5h1v1h-1z M437 49h1v1h-1z M114 123h1v1h-1z M358 20h1v1h-1z M407 59h1v1h-1z M121 163h1v1h-1z M366 161h1v1h-1z M339 12h1v1h-1z M503 72h1v1h-1z M436 105h1v1h-1z M203 38h1v1h-1z M77 104h1v1h-1z M510 30h1v1h-1z M706 82h1v1h-1z M669 129h1v1h-1z M647 108h1v1h-1z M34 98h1v1h-1z M212 99h1v1h-1z M165 132h1v1h-1z M480 119h1v1h-1z M82 31h1v1h-1z M218 49h1v1h-1z M130 159h1v1h-1z M28 105h1v1h-1z M247 170h1v1h-1z M216 71h1v1h-1z M585 120h1v1h-1z M423 85h1v1h-1z M501 23h1v1h-1z M267 67h1v1h-1z M190 31h1v1h-1z M176 106h1v1h-1z M474 41h1v1h-1z M328 43h1v1h-1z M609 74h1v1h-1z M96 157h1v1h-1z M665 43h1v1h-1z M149 99h1v1h-1z M114 36h1v1h-1z M177 131h1v1h-1z M81 112h1v1h-1z M290 115h1v1h-1z M243 115h1v1h-1z M481 168h1v1h-1z M701 152h1v1h-1z M394 139h1v1h-1z M73 18h1v1h-1z M141 136h1v1h-1z M678 90h1v1h-1z M503 55h9v1h-9z M520 37h4v1h-4z M701 168h10v1h-10z M593 159h5v1h-5z M44 17h7v1h-7z M503 92h6v1h-6z M459 86h7v1h-7z M694 141h2v1h-2z M290 124h9v1h-9z M299 39h7v1h-7z M579 75h7v1h-7z M669 141h3v1h-3z M635 39h8v1h-8z M651 92h9v1h-9z M321 50h7v1h-7z M594 49h4v1h-4z M262 152h7v1h-7z M430 33h2v1h-2z M157 134h10v1h-10z M150 129h3v1h-3z M279 118h4v1h-4z M108 148h7v1h-7z"/>
+    <path id="static-b" opacity="0" d="M97 147h1v1h-1z M551 136h1v1h-1z M34 141h1v1h-1z M289 41h1v1h-1z M467 77h1v1h-1z M178 11h1v1h-1z M369 156h1v1h-1z M614 160h1v1h-1z M336 58h1v1h-1z M634 126h1v1h-1z M335 102h1v1h-1z M7 132h1v1h-1z M321 47h1v1h-1z M307 74h1v1h-1z M600 89h1v1h-1z M456 159h1v1h-1z M628 148h1v1h-1z M527 57h1v1h-1z M324 44h1v1h-1z M61 156h1v1h-1z M40 90h1v1h-1z M304 59h1v1h-1z M149 33h1v1h-1z M386 161h1v1h-1z M603 103h1v1h-1z M338 58h1v1h-1z M617 58h1v1h-1z M565 164h1v1h-1z M505 23h1v1h-1z M169 24h1v1h-1z M456 91h1v1h-1z M349 44h1v1h-1z M254 106h1v1h-1z M94 77h1v1h-1z M32 23h1v1h-1z M212 50h1v1h-1z M227 166h1v1h-1z M72 26h1v1h-1z M380 10h1v1h-1z M211 144h1v1h-1z M243 125h1v1h-1z M469 30h1v1h-1z M580 144h1v1h-1z M153 9h1v1h-1z M28 148h1v1h-1z M172 63h1v1h-1z M133 166h1v1h-1z M147 157h1v1h-1z M502 138h1v1h-1z M40 80h1v1h-1z M10 38h1v1h-1z M108 67h1v1h-1z M322 161h1v1h-1z M54 65h1v1h-1z M216 4h1v1h-1z M14 138h1v1h-1z M657 55h1v1h-1z M621 133h1v1h-1z M656 43h1v1h-1z M16 28h1v1h-1z M96 5h1v1h-1z M248 10h1v1h-1z M590 57h1v1h-1z M356 38h1v1h-1z M334 159h11v1h-11z M478 71h7v1h-7z M530 167h3v1h-3z M260 147h11v1h-11z M235 21h8v1h-8z M209 112h10v1h-10z M495 60h9v1h-9z M249 69h6v1h-6z M105 42h5v1h-5z M110 40h5v1h-5z M641 166h7v1h-7z M418 68h9v1h-9z M258 68h4v1h-4z M617 94h6v1h-6z M496 131h11v1h-11z M71 103h3v1h-3z M339 35h9v1h-9z M501 70h9v1h-9z M642 95h4v1h-4z M192 166h10v1h-10z M363 96h2v1h-2z M29 90h5v1h-5z"/>
+  </g>
   <rect id="cursor" x="22" y="21" width="7.3" height="14.5" fill="#a2ebaf" aria-hidden="true"/>
 </svg>
